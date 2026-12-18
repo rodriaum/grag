@@ -7,7 +7,7 @@
 ## Table of contents
 
 - [Table of contents](#table-of-contents)
-- [Fork Differences](#fork-differences)
+- [Project Origins](#project-origins)
     - [Deployment](#deployment)
 - [How to Use](#how-to-use)
     - [Organization Activity Graph](#organization-activity-graph)
@@ -24,9 +24,9 @@
 - [Star History](#star-history)
     - [Made with ❤ and TypeScript ](#made-with--and-typescript-)
 
-## Fork Differences
+## Project Origins
 
-This project is a modernized fork of [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph), rebuilt from the ground up as **v2**.
+GRAG is an independent project based on [github-readme-activity-graph](https://github.com/Ashutosh00710/github-readme-activity-graph), rebuilt from the ground up with a modern architecture.
 
 While preserving the original concept and core functionality, this version introduces:
 
@@ -37,7 +37,7 @@ While preserving the original concept and core functionality, this version intro
 - **Advanced Customization:** New graph styles, themes and additional visual options.
 - **Improved API:** Better validation, error handling, caching and rate limiting.
 
-The original project remains the foundation, while this fork follows an independent development direction with a modern architecture and expanded capabilities.
+The original project served as the foundation for GRAG, which is now developed independently with its own direction and expanded capabilities.
 
 ### Deployment
 
