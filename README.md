@@ -45,6 +45,8 @@ The project is deployed at `grag.rodriaum.com`
 
 Visit the deployment using the link [here](https://grag.rodriaum.com).
 
+The previous domain, `github-act-graph.rodriaum.com`, redirects to `grag.rodriaum.com` using an HTTP 307 (Temporary Redirect).
+
 ## How to Use
 
 Just paste the following URL in your profile readme and you are good to go.
