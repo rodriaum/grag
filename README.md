@@ -41,9 +41,9 @@ The original project served as the foundation for GRAG, which is now developed i
 
 ### Deployment
 
-The project is deployed at `github-act-graph.rodriaum.com`
+The project is deployed at `grag.rodriaum.com`
 
-Visit the deployment using the link [here](https://github-act-graph.rodriaum.com).
+Visit the deployment using the link [here](https://grag.rodriaum.com).
 
 ## How to Use
 
@@ -52,7 +52,7 @@ Just paste the following URL in your profile readme and you are good to go.
 **Pass your `username` in the URL**
 
 ```md
-[![rodriaum's github activity graph](https://github-act-graph.rodriaum.com/graph?username=rodriaum)](https://github.com/rodriaum/github-readme-activity-graph)
+[![rodriaum's github activity graph](https://grag.rodriaum.com/graph?username=rodriaum)](https://github.com/rodriaum/github-readme-activity-graph)
 ```
 
 ### Organization Activity Graph
@@ -63,7 +63,7 @@ Just paste the following URL in your profile readme and you are good to go.
 You can also generate an activity graph for a GitHub organization. Use the `organization` parameter with the organization's GitHub login:
 
 ```md
-[![StudioLoad organization activity graph](https://github-act-graph.rodriaum.com/graph?organization=StudioLoad)](https://github.com/StudioLoad)
+[![StudioLoad organization activity graph](https://grag.rodriaum.com/graph?organization=StudioLoad)](https://github.com/StudioLoad)
 ```
 
 The organization graph counts commits across the organization's **public repositories only**. It does not include private repositories and does not require access to them. Anyone can embed the graph in a README by replacing `StudioLoad` with the organization's login.
@@ -87,7 +87,7 @@ This allows private contributions to appear in the user's profile contribution g
 _`username=rodriaum&theme=theme_name`_
 
 ```md
-[![rodriaum's github activity graph](https://github-act-graph.rodriaum.com/graph?username=rodriaum&theme=dracula)](https://github.com/rodriaum/github-readme-activity-graph)
+[![rodriaum's github activity graph](https://grag.rodriaum.com/graph?username=rodriaum&theme=dracula)](https://github.com/rodriaum/github-readme-activity-graph)
 ```
 
 [Manual Customization](#customization) is also available
@@ -125,7 +125,7 @@ Choose the graph style independently from the theme:
 
 ## Customization
 
-Personalize your GitHub activity graph using the [online customizer](https://github-act-graph.rodriaum.com/). Adjust its appearance and generate a graph URL ready to use in your profile README.
+Personalize your GitHub activity graph using the [online customizer](https://grag.rodriaum.com/). Adjust its appearance and generate a graph URL ready to use in your profile README.
 
 ![Customization interface preview](./public/customizer-preview.png)
 
@@ -138,7 +138,7 @@ You can also configure the graph manually using URL parameters.
 <img src="./public/examples/minimal.svg" width="100%" alt="Minimal graph preview" />
 
 ```text
-https://github-act-graph.rodriaum.com/graph?username=rodriaum&theme=shadcn-dark&type=default&area=false&grid=false&show_point=false&hide_y_axis=true&hide_border=true
+https://grag.rodriaum.com/graph?username=rodriaum&theme=shadcn-dark&type=default&area=false&grid=false&show_point=false&hide_y_axis=true&hide_border=true
 ```
 
 #### Sparkline
@@ -146,7 +146,7 @@ https://github-act-graph.rodriaum.com/graph?username=rodriaum&theme=shadcn-dark&
 <img src="./public/examples/sparkline.svg" width="100%" alt="Sparkline graph preview" />
 
 ```text
-https://github-act-graph.rodriaum.com/graph?username=rodriaum&theme=github-dark&type=default&area=true&grid=false&show_point=false&hide_y_axis=false&hide_border=true
+https://grag.rodriaum.com/graph?username=rodriaum&theme=github-dark&type=default&area=true&grid=false&show_point=false&hide_y_axis=false&hide_border=true
 ```
 
 ### Common Options
